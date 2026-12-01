@@ -43,3 +43,7 @@ Here are some photos of beginning designs to older ones -->
 These are just a few things you can do.
 
 The guide in question: https://github.com/karnxx/merbl/blob/main/guide.md
+
+Links to the 3D designs -->
+https://cad.onshape.com/documents/835652cff37dd65d5cff4ea2/w/6fdd37f91eb80ae9f345c172/e/9e446219e61b36624b0a211d
+https://cad.onshape.com/documents/e49086c06f7fac23cc85c0e2/w/50b652acf2693806e05d361f/e/dd36065bb04e6c3a4f4e43f6
