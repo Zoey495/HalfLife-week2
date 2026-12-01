@@ -56,6 +56,7 @@ https://cad.onshape.com/documents/e49086c06f7fac23cc85c0e2/w/50b652acf2693806e05
 ------------------------------
 
 Item,Qty,Supplier,Cost/item,Total Cost,link
+filament,1,Amazon,$20.99,$20.99,link[Item,Qty,Supplier,Cost/item,Total Cost,link
 filament,1,Amazon,$20.99,$20.99,https://www.amazon.ca/Toughness-Durability-High-Impact-Precision-Tangle-Free/dp/B0DCNYLHBT/ref=sr_1_2_sspa?adgrpid=1362295138756637&dib=eyJ2IjoiMSJ9.hKuqeryS4DIcMPMBWP_OfXY80hMM-n59vmw6iaJPciqgYu_WnKrJ50T6krucCTgy5YDHyC2mNgOKknlm5Z8PyKVposcQPIg0QTUNgAenEMSQH0qM3BZoUDBaeUeXsKjoBgRU0yV_3UDY0WiLvBKf8zHjwiboOcPXWYw_qozynm774cZdWkfh0jo97DOTGPzAdYQzC_P3r_I9lQ5rjKIeJuhuhRVKon8p858UWCmxJy1g7p4Je65doSHZSBGx-oajyyJDRWImjC-ZsMt7KI2vOHkiyBkekT5Kb3W69umOlz0.jMIsgzp1kMU_mHY_osho13waugsvfHWP7t104V_OBvE&dib_tag=se&hvadid=85143957554676&hvbmt=be&hvdev=c&hvlocphy=125227&hvnetw=o&hvqmt=e&hvtargid=kwd-85143614904115%3Aloc-32&hydadcr=1503_13523064&keywords=3d%2Bprinter%2Bspool&mcid=146284a070bc33d29bd6c0311ec9d144&msclkid=b0cb83e648f51bab2a0ae8e86891c0b1&qid=1796087999&refinements=p_36%3A-3000%2Cp_76%3A3276484011&rnid=12035759011&rps=1&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+Estimated total shipping,1,,,$0.00,]
 Estimated total shipping,1,,,$0.00,
-
